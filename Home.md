@@ -16,6 +16,10 @@ The first round (when there is no average), the player will get a temporary 0-0 
 
 If you prefer some other bye scoring strategy, I suggest manually adding the bye during setup.
 
+### New tournament
+
+There is currently no support for multiple tournaments, or saving old ones. When you start a new tournament, simply remove all existing players. 
+
 ## Limitations
 
 The application uses localStorage, i.e. it stores all the data you enter in your browser. Because of this you cannot move a tournament from one device to another, so be sure to set everything up on the device you will use during the tournament. 
