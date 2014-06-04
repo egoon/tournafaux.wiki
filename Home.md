@@ -12,7 +12,7 @@ The app prioritises TP, VP diff and then VP total for scoring and matching.
 ### Byes
 
 If you enter an uneven amount of players, a bye (-) will be automatically generated. Scoring against this bye will be an average of the other games by the player that was matched against the bye.
-The first round (when there is no average), the player will get a temporary 5-4 victory.
+The first round (when there is no average), the player will get a temporary 0-0 draw.
 
 If you prefer some other bye scoring strategy, I suggest manually adding the bye during setup.
 
