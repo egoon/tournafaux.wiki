@@ -3,8 +3,8 @@
 
 ## Usage
 
-Enter the names of all participants. Then, to randomise opponents, click on the Generate round button.
-First round will be completely random.
+Enter the names of all participants, and if you wish you can add City and Faction for each player. Then, to randomise opponents, click on the Generate round button.
+First round will be random, but the algorithm tries to make players face players from other cities/factions.
 Second round, and onwards, will try to match people with equivalent results that have not already played a game against each other.
 
 The app prioritises TP, VP diff and then VP total for scoring and matching.
