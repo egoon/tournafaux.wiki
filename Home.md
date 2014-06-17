@@ -1,5 +1,8 @@
 # Welcome to the tournafaux wiki!
 
+## Definition
+
+Tournafaux is a tournament planner for [Swiss-style tournaments](http://en.wikipedia.org/wiki/Swiss-system_tournament). It is designed for use in [Malifaux](http://en.wikipedia.org/wiki/Malifaux), but can probably be used in other games and sports as well. Additional tournament styles (round robin, single elimination, double elimination etc) may be added in the future.
 
 ## Usage
 
