@@ -18,6 +18,8 @@ These are the next features that will be implemented, in (most likely) order.
 These are features that just might be added at some point
 
 * Make bye scoring a setting (#12)
+* Multiple tournaments support
+* Sharing/copying tournaments
 * "Everything Lucius' Incident Logbook does"
 * More tournament formats, such as round robin, single elimination, double elimination, group play
 
