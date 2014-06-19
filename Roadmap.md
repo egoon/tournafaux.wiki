@@ -6,7 +6,6 @@ This page will contain planned and unplanned features. If you wish to see a feat
 
 These are the next features that will be implemented, in (most likely) order.
 
-1. Make number of tables available a setting (#22)
 1. Gaining grounds bye and ringer (#32)
 1. Disqualifications and forfeits (#33)
 1. Gaining grounds round pairings (#31)
