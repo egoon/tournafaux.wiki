@@ -21,10 +21,23 @@ The app ranks TP, VP diff and then VP total for scoring and matching. ([A settin
 Players will be assigned to tables they have not played on before, if possible. It is assumed that there are #players/2 tables in the tournament. ([A setting for this will be available in the future](https://github.com/egoon/tournafaux/issues/22))
 
 ### Byes
-If you enter an uneven amount of players, a bye (-) will be automatically generated. Scoring against this bye will be an average of the other games by the player that was matched against the bye.
-The first round (when there is no average), the player will get a temporary 0-0 draw. ([The bye's score and first round temporary score will be a setting in the future](https://github.com/egoon/tournafaux/issues/12))
+If you have an uneven amount of players, a Bye will be automatically generated. In the first round a random player will be matched against the bye. In the next rounds the player with the lowest score, that has not already received a bye, will get the bye.
 
-If you prefer some other bye scoring strategy, I suggest manually adding the bye during setup.
+#### Average Bye
+Scoring against this bye will be an average of the other games by the player that was matched against the bye.
+The first round (when there is no average), the player will get a temporary 0-0 draw.
+
+#### Gaining Grounds 2014 Bye
+A player that receives the bye will score 3 TP, 10 VP and +5 VP diff.
+
+### Ringer
+A Ringer is a good friend or other person who agrees to step in and play, should the number of players be uneven. And concede should the number of players even out again, due to disqualifications or forfeits.
+
+#### Non-Competing Ringer
+If a tournaments organiser steps in as Ringer, she will not be part of the final results, and will be matched like a bye.
+
+#### Competing Ringer
+A regular Ringer will, assuming she takes part of the entire tournament, be treated and matched like a regular player. 
 
 ### New tournament
 
