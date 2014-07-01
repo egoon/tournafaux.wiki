@@ -39,6 +39,14 @@ If a tournaments organiser steps in as Ringer, she will not be part of the final
 #### Competing Ringer
 A regular Ringer will, assuming she takes part of the entire tournament, be treated and matched like a regular player. 
 
+### Tournament Types
+
+#### Swiss 
+A non-elimination tournament played over a number of rounds that may be fewer than the number of participants. Each round each player will face an opponent with similar points, that has not been faced before. See [Wikipedia: Swiss-system tournament](http://en.wikipedia.org/wiki/Swiss-system_tournament) for more details.
+
+#### Gaining Grounds 2014 Swiss-like
+Like the Swiss system, but players may face each other more than once, if they have played at least two rounds against other opponents. So a player may face the same person in round 1 and round 4.
+
 ### New tournament
 
 There is currently no support for multiple tournaments, or saving old ones. When you start a new tournament, simply remove all existing players. (Some means of saving historic tournaments will probably be available in the future)
