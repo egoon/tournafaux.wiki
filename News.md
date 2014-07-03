@@ -1,6 +1,13 @@
 New features are usually published on mondays or tuesdays. Bug fixes are published as they are available.
 
-### 2014-06-30: Gaining grounds 2014 compliant
+#### Next release: Help Text and bug fixes
+
+* Clear settings/trounament button
+* Help texts for Tournament Types
+* _Fixed issue with webhotel inserting javascript in html pages_
+* _Fixed bug in table assignments_
+
+#### 2014-06-30: Gaining grounds 2014 compliant
 
 * Added option for 10-5 wins against Bye
 * Added options for competing and non-competing Ringer
