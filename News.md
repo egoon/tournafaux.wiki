@@ -2,7 +2,7 @@ New features are usually published on mondays or tuesdays. Bug fixes are publish
 
 #### Next release: Help Text and bug fixes
 
-* Clear settings/trounament button
+* Clear settings/tournament button
 * Help texts for Tournament Types
 * _Fixed issue with webhotel inserting javascript in html pages_
 * _Fixed bug in table assignments_
