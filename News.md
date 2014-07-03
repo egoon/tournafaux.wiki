@@ -1,0 +1,6 @@
+## 2014-06-30: Gaining grounds 2014 compliant
+
+* Added option for 10-5 wins against Bye
+* Added options for competing and non-competing Ringer
+* Added option to allow players to face each other again after three rounds
+* Ability to remove players after the tournament has started (Forfeits/Disqualifications)
