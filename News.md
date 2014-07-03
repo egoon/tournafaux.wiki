@@ -1,4 +1,4 @@
-## 2014-06-30: Gaining grounds 2014 compliant
+### 2014-06-30: Gaining grounds 2014 compliant
 
 * Added option for 10-5 wins against Bye
 * Added options for competing and non-competing Ringer
