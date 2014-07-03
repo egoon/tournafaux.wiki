@@ -1,3 +1,5 @@
+New features are usually published on mondays or tuesdays. Bug fixes are published as they are available.
+
 ### 2014-06-30: Gaining grounds 2014 compliant
 
 * Added option for 10-5 wins against Bye
