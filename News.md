@@ -1,6 +1,6 @@
 New features are usually published on mondays or tuesdays. Bug fixes are published as they are available.
 
-#### Next release: Help Text and bug fixes
+#### 2014-07-07: Help Text and bug fixes
 
 * Clear settings/tournament button
 * Help texts for Tournament Types
