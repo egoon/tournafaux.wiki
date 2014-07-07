@@ -6,7 +6,6 @@ This page will contain planned and unplanned features. If you wish to see a feat
 
 These are the next features that will be implemented, in (most likely) order.
 
-1. Button to clear tournament data (#37)
 1. Checkbox to disable non-GG options (#38)
 1. Add scoring by achievements (#7)
 1. Select order of importance tp, vpdiff, vp (#8)
