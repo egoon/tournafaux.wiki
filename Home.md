@@ -60,7 +60,7 @@ Localstorage is a feature in the Html5 specification, and is only supported from
 
 ## Offline viewing
 
-The application can also be viewed offline if it has been visited before, which is practical if your venue does not have wifi or cell coverage.
+The application can also be viewed offline if it has been visited before, which is practical if your venue does not have wifi or cell coverage. 
 
 ### Limitations
 Offline viewing is a feature in the Html5 specification, and is only supported from Firefox 3.5, Safari 4, Chrome 5, Opera 10.6, Iphone 2.1 and Android 2, and not available in IE.
