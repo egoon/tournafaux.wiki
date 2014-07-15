@@ -1,5 +1,9 @@
 New features are usually published on mondays or tuesdays. Bug fixes are published as they are available.
 
+#### 2014-07-14: Gaining grounds checkbox
+
+* Checkbox for disabling non-gg options
+
 #### 2014-07-07: Help Text and bug fixes
 
 * Clear settings/tournament button
