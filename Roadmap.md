@@ -6,8 +6,9 @@ This page will contain planned and unplanned features. If you wish to see a feat
 
 These are the next features that will be implemented, in (most likely) order.
 
-1. Checkbox to disable non-GG options (#38)
 1. Add scoring by achievements (#7)
+1. Improved matching algorithm (#42)
+1. Grudge match (#41)
 1. Select order of importance tp, vpdiff, vp (#8)
 1. Results page with mailto malifaux rankings (#23)
 1. Strategy, schemes, deployment, size, duration, start time, last turn, last activation settings for each round (#20)
