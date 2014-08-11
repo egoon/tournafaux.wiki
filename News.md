@@ -1,9 +1,10 @@
 New features are usually published on mondays or tuesdays. Bug fixes are published as they are available.
 
-#### Next Release: Grudge Match
+#### 2014-08-11: Grudge Match
 
 * Possibility to choose opponents for first round
 * Improved stability
+* More help texts
 
 #### 2014-07-14: Gaining grounds checkbox
 
