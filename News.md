@@ -1,5 +1,9 @@
 New features are usually published on mondays or tuesdays. Bug fixes are published as they are available.
 
+#### 2014-08-12: Bugfix
+
+* Fixed bug where it was impossible to register 0 vp
+
 #### 2014-08-11: Grudge Match
 
 * Possibility to choose opponents for first round
