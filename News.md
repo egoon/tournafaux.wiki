@@ -1,4 +1,4 @@
-New features are usually published on mondays or tuesdays. Bug fixes are published as they are available.
+New features are usually published on Mondays or Tuesdays. Bug fixes are published as they are available.
 
 #### 2014-08-12: Bugfix
 
