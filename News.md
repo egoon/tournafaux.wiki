@@ -1,5 +1,11 @@
 New features are usually published on Mondays or Tuesdays. Bug fixes are published as they are available.
 
+#### Next release: Results page
+
+* Final results
+* Individual results
+* Link to mail results to malifaux rankings
+
 #### 2014-08-12: Bugfix
 
 * Fixed bug where it was impossible to register 0 vp
