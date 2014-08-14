@@ -4,7 +4,6 @@ This page will contain planned and unplanned features. If you wish to see a feat
 
 These are the next features that will be implemented, in (most likely) order.
 
-1. Grudge match (#41)
 1. Results page with mailto malifaux rankings (#23)
 1. Improved matching algorithm (#42)
 1. Select order of importance tp, vpdiff, vp (#8)
