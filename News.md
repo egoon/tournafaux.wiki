@@ -1,6 +1,6 @@
 New features are usually published on Mondays or Tuesdays. Bug fixes are published as they are available.
 
-#### Next release: Results page
+#### 2014-08-25: Results page
 
 * Final results
 * Individual results
