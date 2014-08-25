@@ -2,9 +2,8 @@ This page will contain planned and unplanned features. If you wish to see a feat
 
 ## Planned features
 
-These are the next features that will be implemented, in (most likely) order.
+These are the next features that will be implemented, (most likely) in order.
 
-1. Results page with mailto malifaux rankings (#23)
 1. Improved matching algorithm (#42)
 1. Select order of importance tp, vpdiff, vp (#8)
 1. Strategy, schemes, deployment, size, duration, start time, last turn, last activation settings for each round (#20)
