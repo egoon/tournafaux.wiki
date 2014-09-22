@@ -1,5 +1,9 @@
 New features are usually published on Mondays or Tuesdays. Bug fixes are published as they are available.
 
+#### 2014-09-22: Improved results
+
+* Show calculated scores for matches against average bye
+
 #### 2014-08-25: Results page
 
 * Final results
