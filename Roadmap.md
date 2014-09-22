@@ -4,7 +4,7 @@ This page will contain planned and unplanned features. If you wish to see a feat
 
 These are the next features that will be implemented, (most likely) in order.
 
-1. Improved matching algorithm (#42)
+1. Add scoring by achievements (#7)
 1. Select order of importance tp, vpdiff, vp (#8)
 1. Strategy, schemes, deployment, size, duration, start time, last turn, last activation settings for each round (#20)
 1. Timer with feedback (#21)
@@ -13,7 +13,7 @@ These are the next features that will be implemented, (most likely) in order.
 
 These are features that just might be added at some point
 
-* Add scoring by achievements (#7)
+1. Improved matching algorithm (#42)
 * Make bye scoring a setting (#12)
 * Multiple tournaments support
 * Sharing/copying tournaments
