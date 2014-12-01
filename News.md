@@ -1,5 +1,10 @@
 New features are usually published on Mondays or Tuesdays. Bug fixes are published as they are available.
 
+#### 2014-12-01: Round info window
+
+* Deployment, Strategy and Schemes can now be entered per round.
+* Ability to open a new window (for projectors etc) with round info: pairings, deployment, strategy and schemes
+
 #### 2014-09-22: Improved results
 
 * Show calculated scores for matches against average bye
