@@ -1,6 +1,6 @@
-New features are usually published on Mondays or Tuesdays. Bug fixes are published as they are available.
+New features are usually published on Mondays through Wednesdays. Bug fixes are published as they are available.
 
-#### Next Release: New matching algorithm
+#### 2014-12-10: New matching algorithm
 
 * New matching algorithm that focuses more on matching the top players against top players
 * Bugfix: Non-competing ringer gets matched to the lowest scoring player
