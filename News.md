@@ -4,6 +4,7 @@ New features are usually published on Mondays or Tuesdays. Bug fixes are publish
 
 * New matching algorithm that focuses more on matching the top players against top players
 * Bugfix: Non-competing ringer gets matched to the lowest scoring player
+* Wider Victory Point input fields. There should be room for 10 now.
 
 #### 2014-12-01: Round info window
 
