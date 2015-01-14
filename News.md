@@ -3,6 +3,8 @@ New features are usually published on Mondays through Wednesdays. Bug fixes are 
 #### Next Release
 
 * Wider Rounds and Tables input field
+* Bugfix: First round bye scoring
+* Bugfix: New tournament infinite loop
 
 #### 2014-12-10: New matching algorithm
 
