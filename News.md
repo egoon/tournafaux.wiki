@@ -1,5 +1,7 @@
 New features are usually published on Mondays through Wednesdays. Bug fixes are published as they are available.
 
+#### Next Release: New and Classic rotation (from GG15)
+
 #### 2015-01-14: UI fix and bug fixes
 
 * Wider Rounds and Tables input field
