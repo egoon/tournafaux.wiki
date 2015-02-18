@@ -1,6 +1,11 @@
 New features are usually published on Mondays through Wednesdays. Bug fixes are published as they are available.
 
-#### Next Release: New and Classic rotation (from GG15)
+#### 2015-02-18: New and Classic rotation (from GG15), and matching fixes
+
+* Added new and classic rotations for strategy selections
+* Bugfix: round parings is not random
+* Bugfix: Choose first opponent should work again
+* Bugfix: City and faction 'unmatching' should work again
 
 #### 2015-01-14: UI fix and bug fixes
 
